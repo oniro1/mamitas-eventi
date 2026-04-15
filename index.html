@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mamitas — Spazio Eventi · Lugano</title>
+  <meta name="description" content="Mamitas ospita cene private, lauree, feste e celebrazioni nel cuore di Lugano. Richiedi un preventivo." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">
+      <span class="logo__word">Mamitas</span>
+      <span class="logo__tag">Spazio Eventi</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#spazio">Lo Spazio</a></li>
+      <li><a href="#eventi">Tipi di Evento</a></li>
+      <li><a href="#pacchetti">Pacchetti</a></li>
+      <li><a href="#galleria">Galleria</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+    <a href="#richiedi" class="btn btn--primary nav__cta">Richiedi preventivo</a>
+    <button class="nav__burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mob" id="mob">
+    <button class="mob__close" onclick="closeMob()">&#x2715;</button>
+    <ul>
+      <li><a href="#spazio"    onclick="closeMob()">Lo Spazio</a></li>
+      <li><a href="#eventi"    onclick="closeMob()">Tipi di Evento</a></li>
+      <li><a href="#pacchetti" onclick="closeMob()">Pacchetti</a></li>
+      <li><a href="#galleria"  onclick="closeMob()">Galleria</a></li>
+      <li><a href="#contatti"  onclick="closeMob()">Contatti</a></li>
+    </ul>
+    <a href="#richiedi" class="btn btn--primary" onclick="closeMob()">Richiedi preventivo</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__inner container">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Lugano · Spazio Privato per Eventi</span>
+        <h1>Il tuo momento<br />merita il <em>posto giusto</em>.</h1>
+        <p>Cene private, lauree, compleanni, anniversari e feste aziendali.<br />Mamitas mette a disposizione il suo spazio, la sua cucina e il suo team per rendere ogni occasione indimenticabile.</p>
+        <div class="hero__ctas">
+          <a href="#richiedi" class="btn btn--primary">Richiedi un preventivo</a>
+          <a href="#pacchetti" class="btn btn--outline">Vedi i pacchetti</a>
+        </div>
+      </div>
+      <div class="hero__aside">
+        <div class="aside__card">
+          <ul class="aside__list">
+            <li><span class="aside__check">✓</span> Fino a 80 ospiti</li>
+            <li><span class="aside__check">✓</span> Menù personalizzato</li>
+            <li><span class="aside__check">✓</span> Open bar disponibile</li>
+            <li><span class="aside__check">✓</span> Terrazza sul lago</li>
+            <li><span class="aside__check">✓</span> Impianto audio/video</li>
+            <li><span class="aside__check">✓</span> Decorazioni incluse</li>
+          </ul>
+          <div class="aside__separator"></div>
+          <p class="aside__note">Risposta entro 24 ore · Preventivo gratuito</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span></span>
+      <p>Scopri di più</p>
+    </div>
+  </section>
+
+  <!-- NUMERI -->
+  <section class="numeri">
+    <div class="container numeri__grid">
+      <div class="numero">
+        <span class="numero__n">200<sup>+</sup></span>
+        <span class="numero__l">eventi ospitati</span>
+      </div>
+      <div class="numero__sep"></div>
+      <div class="numero">
+        <span class="numero__n">80</span>
+        <span class="numero__l">ospiti max</span>
+      </div>
+      <div class="numero__sep"></div>
+      <div class="numero">
+        <span class="numero__n">3</span>
+        <span class="numero__l">sale disponibili</span>
+      </div>
+      <div class="numero__sep"></div>
+      <div class="numero">
+        <span class="numero__n">★ 4.9</span>
+        <span class="numero__l">valutazione media</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPAZIO -->
+  <section class="spazio section" id="spazio">
+    <div class="container spazio__grid">
+      <div class="spazio__text">
+        <span class="label">Lo Spazio</span>
+        <h2>Tre ambienti,<br />un'unica <em>atmosfera</em>.</h2>
+        <p class="lead">Mamitas dispone di tre spazi distinti che si adattano a ogni tipo di evento: dalla cena intima per pochi amici alla grande festa con tutta la famiglia.</p>
+        <div class="spazio__rooms">
+          <div class="room">
+            <div class="room__header">
+              <h4>La Sala Principale</h4>
+              <span class="room__cap">fino a 50 persone</span>
+            </div>
+            <p>Ampio salone con tavoli eleganti, impianto audio integrato e proiettore. Perfetto per cene di gala, lauree e cerimonie aziendali.</p>
+          </div>
+          <div class="room">
+            <div class="room__header">
+              <h4>La Terrazza</h4>
+              <span class="room__cap">fino a 40 persone</span>
+            </div>
+            <p>Vista panoramica sul lago di Lugano. Aperta nella bella stagione, riscaldata in autunno. Il palcoscenico naturale più bello della città.</p>
+          </div>
+          <div class="room">
+            <div class="room__header">
+              <h4>Il Salotto Privato</h4>
+              <span class="room__cap">fino a 20 persone</span>
+            </div>
+            <p>Spazio raccolto e riservato, con divani e tavoli bassi. Ideale per feste private, pre-cena o eventi esclusivi in piccola compagnia.</p>
+          </div>
+        </div>
+      </div>
+      <div class="spazio__visuals">
+        <div class="visual__main"></div>
+        <div class="visual__row">
+          <div class="visual__sm visual__sm--1"></div>
+          <div class="visual__sm visual__sm--2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPI DI EVENTO -->
+  <section class="eventi-types section" id="eventi">
+    <div class="container">
+      <div class="section__head">
+        <span class="label">Tipi di Evento</span>
+        <h2>Ogni occasione<br />è <em>speciale</em>.</h2>
+        <p class="section__sub">Dall'evento più formale a quello più festoso — siamo attrezzati per tutto.</p>
+      </div>
+      <div class="events__grid">
+
+        <div class="ecard">
+          <div class="ecard__img ecard__img--cena">
+            <span class="ecard__num">01</span>
+          </div>
+          <div class="ecard__body">
+            <h3>Cene Private</h3>
+            <p>Menu degustazione su misura, abbinamenti vino, servizio al tavolo dedicato. Per anniversari, proposte di matrimonio o semplicemente una serata da ricordare.</p>
+            <ul class="ecard__features">
+              <li>Menù personalizzato</li>
+              <li>Sommelier su richiesta</li>
+              <li>Allestimento floreale</li>
+            </ul>
+            <a href="#richiedi" class="ecard__link">Prenota una cena →</a>
+          </div>
+        </div>
+
+        <div class="ecard">
+          <div class="ecard__img ecard__img--laurea">
+            <span class="ecard__num">02</span>
+          </div>
+          <div class="ecard__body">
+            <h3>Lauree &amp; Feste di Diploma</h3>
+            <p>Hai finalmente preso la laurea — meriti una festa all'altezza. Aperitivo, cena buffet o a menu, torta personalizzata e open bar per festeggiare come si deve.</p>
+            <ul class="ecard__features">
+              <li>Proiettore per foto e video</li>
+              <li>Torta personalizzata</li>
+              <li>Open bar disponibile</li>
+            </ul>
+            <a href="#richiedi" class="ecard__link">Organizza la tua festa →</a>
+          </div>
+        </div>
+
+        <div class="ecard">
+          <div class="ecard__img ecard__img--compleanno">
+            <span class="ecard__num">03</span>
+          </div>
+          <div class="ecard__body">
+            <h3>Compleanni &amp; Anniversari</h3>
+            <p>18, 30, 40, 50 o semplicemente un compleanno normale che vuoi rendere speciale. Decorazioni a tema, musica, cocktail e tutto ciò che serve per far sentire il protagonista unico.</p>
+            <ul class="ecard__features">
+              <li>Decorazioni a tema incluse</li>
+              <li>Playlist personalizzata</li>
+              <li>Foto ricordo</li>
+            </ul>
+            <a href="#richiedi" class="ecard__link">Festeggia da noi →</a>
+          </div>
+        </div>
+
+        <div class="ecard">
+          <div class="ecard__img ecard__img--aziendale">
+            <span class="ecard__num">04</span>
+          </div>
+          <div class="ecard__body">
+            <h3>Eventi Aziendali</h3>
+            <p>Team building, cene di gala, presentazioni prodotto, aperitivi di networking. Spazio professionale con proiettore, microfono e catering di alto livello.</p>
+            <ul class="ecard__features">
+              <li>Proiettore + microfono</li>
+              <li>Catering professionale</li>
+              <li>Wi-Fi dedicato</li>
+            </ul>
+            <a href="#richiedi" class="ecard__link">Pianifica il tuo evento →</a>
+          </div>
+        </div>
+
+        <div class="ecard ecard--wide">
+          <div class="ecard__img ecard__img--altro">
+            <span class="ecard__num">05</span>
+          </div>
+          <div class="ecard__body">
+            <h3>Battesimi, Comunioni &amp; Altro</h3>
+            <p>Ogni momento della vita merita di essere celebrato. Siamo felici di organizzare eventi su misura per qualsiasi occasione — basta contattarci e costruiamo insieme il programma perfetto.</p>
+            <ul class="ecard__features">
+              <li>Menù per bambini disponibile</li>
+              <li>Decorazioni tematiche</li>
+              <li>Evento completamente su misura</li>
+            </ul>
+            <a href="#richiedi" class="ecard__link">Contattaci per un'idea →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PACCHETTI -->
+  <section class="pacchetti section" id="pacchetti">
+    <div class="pacchetti__bg">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <span class="label label--light">Pacchetti</span>
+          <h2 class="h2--light">Scegli il pacchetto<br />più adatto a te.</h2>
+          <p class="p--light section__sub">Tutti i pacchetti sono personalizzabili. Il preventivo finale dipende dal numero di ospiti e dalle tue scelte.</p>
+        </div>
+        <div class="packs__grid">
+
+          <div class="pack">
+            <div class="pack__header">
+              <span class="pack__name">Essenziale</span>
+              <div class="pack__price">
+                <span class="pack__from">da</span>
+                <span class="pack__num">CHF 35</span>
+                <span class="pack__per">/ persona</span>
+              </div>
+            </div>
+            <ul class="pack__list">
+              <li><span>✓</span> Affitto spazio (3 ore)</li>
+              <li><span>✓</span> Aperitivo di benvenuto</li>
+              <li><span>✓</span> Buffet freddo</li>
+              <li><span>✓</span> Acqua e analcolici</li>
+              <li><span>✓</span> Allestimento base</li>
+              <li class="pack__no"><span>–</span> Open bar</li>
+              <li class="pack__no"><span>–</span> Musica live / DJ</li>
+              <li class="pack__no"><span>–</span> Torta personalizzata</li>
+            </ul>
+            <a href="#richiedi" class="btn btn--outline-dark">Richiedi preventivo</a>
+          </div>
+
+          <div class="pack pack--featured">
+            <div class="pack__badge">Più scelto</div>
+            <div class="pack__header">
+              <span class="pack__name">Completo</span>
+              <div class="pack__price">
+                <span class="pack__from">da</span>
+                <span class="pack__num">CHF 65</span>
+                <span class="pack__per">/ persona</span>
+              </div>
+            </div>
+            <ul class="pack__list">
+              <li><span>✓</span> Affitto spazio (5 ore)</li>
+              <li><span>✓</span> Aperitivo di benvenuto</li>
+              <li><span>✓</span> Cena a menu (3 portate)</li>
+              <li><span>✓</span> Vini selezionati inclusi</li>
+              <li><span>✓</span> Allestimento elegante</li>
+              <li><span>✓</span> Open bar (2 ore)</li>
+              <li><span>✓</span> Impianto audio</li>
+              <li class="pack__no"><span>–</span> Torta personalizzata</li>
+            </ul>
+            <a href="#richiedi" class="btn btn--primary">Richiedi preventivo</a>
+          </div>
+
+          <div class="pack">
+            <div class="pack__header">
+              <span class="pack__name">Premium</span>
+              <div class="pack__price">
+                <span class="pack__from">da</span>
+                <span class="pack__num">CHF 95</span>
+                <span class="pack__per">/ persona</span>
+              </div>
+            </div>
+            <ul class="pack__list">
+              <li><span>✓</span> Affitto spazio (tutta la notte)</li>
+              <li><span>✓</span> Aperitivo gourmet</li>
+              <li><span>✓</span> Cena a menu (4 portate)</li>
+              <li><span>✓</span> Champagne e vini premium</li>
+              <li><span>✓</span> Allestimento su misura</li>
+              <li><span>✓</span> Open bar illimitato</li>
+              <li><span>✓</span> DJ o musica live</li>
+              <li><span>✓</span> Torta personalizzata</li>
+            </ul>
+            <a href="#richiedi" class="btn btn--outline-dark">Richiedi preventivo</a>
+          </div>
+
+        </div>
+        <p class="packs__note">Tutti i pacchetti sono personalizzabili · Minimo 15 persone · IVA inclusa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERIA -->
+  <section class="galleria section" id="galleria">
+    <div class="container">
+      <span class="label">Galleria</span>
+      <h2>Momenti che<br />abbiamo <em>vissuto insieme</em>.</h2>
+    </div>
+    <div class="gallery__masonry">
+      <div class="gal__col">
+        <div class="gal__item gal__item--tall">
+          <div class="gal__img gal__img--1"></div>
+          <div class="gal__caption">Cena di Laurea · Marzo 2025</div>
+        </div>
+        <div class="gal__item">
+          <div class="gal__img gal__img--2"></div>
+          <div class="gal__caption">Compleanno 30 anni · Gen 2025</div>
+        </div>
+      </div>
+      <div class="gal__col gal__col--offset">
+        <div class="gal__item">
+          <div class="gal__img gal__img--3"></div>
+          <div class="gal__caption">Cena Aziendale · Nov 2024</div>
+        </div>
+        <div class="gal__item gal__item--tall">
+          <div class="gal__img gal__img--4"></div>
+          <div class="gal__caption">Anniversario · Feb 2025</div>
+        </div>
+      </div>
+      <div class="gal__col">
+        <div class="gal__item">
+          <div class="gal__img gal__img--5"></div>
+          <div class="gal__caption">Festa di Laurea · Apr 2025</div>
+        </div>
+        <div class="gal__item">
+          <div class="gal__img gal__img--6"></div>
+          <div class="gal__caption">Battesimo · Dic 2024</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIANZE -->
+  <section class="testimonianze section">
+    <div class="container">
+      <span class="label">Cosa dicono</span>
+      <h2>Chi ha già <em>festeggiato</em><br />con noi.</h2>
+      <div class="testi__grid">
+        <div class="testi">
+          <div class="testi__stars">★★★★★</div>
+          <p>"Hanno organizzato la mia cena di laurea in modo impeccabile. Ogni dettaglio era curato — dal menù all'allestimento. I miei genitori erano emozionati quanto me."</p>
+          <div class="testi__author">
+            <div class="testi__avatar">G</div>
+            <div>
+              <strong>Giulia R.</strong>
+              <span>Lugano · Laurea Triennale</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="testi__stars">★★★★★</div>
+          <p>"Abbiamo festeggiato i 50 anni di mio marito qui. Il team è stato straordinario — flessibili, creativi, attenti. La terrazza al tramonto era semplicemente magica."</p>
+          <div class="testi__author">
+            <div class="testi__avatar">M</div>
+            <div>
+              <strong>Monica &amp; Luca B.</strong>
+              <span>Lugano · Compleanno</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi">
+          <div class="testi__stars">★★★★★</div>
+          <p>"Cena aziendale di fine anno per 45 persone. Professionalità al 100%, menù eccellente, servizio impeccabile. Tutti i colleghi hanno fatto i complimenti. Torneremo sicuramente."</p>
+          <div class="testi__author">
+            <div class="testi__avatar">A</div>
+            <div>
+              <strong>Andrea P.</strong>
+              <span>Lugano · Evento Aziendale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RICHIESTA PREVENTIVO -->
+  <section class="richiedi section" id="richiedi">
+    <div class="container richiedi__grid">
+      <div class="richiedi__info">
+        <span class="label">Contattaci</span>
+        <h2>Parliamo del<br />tuo <em>evento</em>.</h2>
+        <p>Compila il modulo e ti ricontattiamo entro 24 ore con una proposta su misura. Il preventivo è gratuito e senza impegno.</p>
+        <div class="richiedi__contact">
+          <div class="rc__item">
+            <span class="rc__icon">◎</span>
+            <div>
+              <strong>Dove siamo</strong>
+              <span>Via Nassa 14, 6900 Lugano</span>
+            </div>
+          </div>
+          <div class="rc__item">
+            <span class="rc__icon">◷</span>
+            <div>
+              <strong>Disponibilità sopralluogo</strong>
+              <span>Lun–Ven 10:00 – 18:00</span>
+              <span>Su appuntamento</span>
+            </div>
+          </div>
+          <div class="rc__item">
+            <span class="rc__icon">◌</span>
+            <div>
+              <strong>Telefono &amp; Email</strong>
+              <span>+41 91 000 00 00</span>
+              <span>eventi@mamitasbar.ch</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="richiedi__form" onsubmit="submitForm(event)">
+        <div class="form__row">
+          <div class="form__group">
+            <label for="nome">Nome e Cognome *</label>
+            <input type="text" id="nome" placeholder="Mario Rossi" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="mario@esempio.it" required />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="telefono">Telefono</label>
+            <input type="tel" id="telefono" placeholder="+41 00 000 00 00" />
+          </div>
+          <div class="form__group">
+            <label for="data">Data dell'evento *</label>
+            <input type="date" id="data" required />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="form__group">
+            <label for="tipo">Tipo di evento *</label>
+            <select id="tipo" required>
+              <option value="" disabled selected>Seleziona…</option>
+              <option>Cena privata</option>
+              <option>Laurea / Diploma</option>
+              <option>Compleanno</option>
+              <option>Anniversario</option>
+              <option>Evento aziendale</option>
+              <option>Battesimo / Comunione</option>
+              <option>Altro</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="ospiti">Numero di ospiti *</label>
+            <input type="number" id="ospiti" placeholder="es. 30" min="5" max="80" required />
+          </div>
+        </div>
+        <div class="form__group form__group--full">
+          <label for="messaggio">Raccontaci il tuo evento</label>
+          <textarea id="messaggio" rows="4" placeholder="Descrivici brevemente cosa hai in mente — tema, orari, esigenze particolari…"></textarea>
+        </div>
+        <div class="form__group form__group--full form__check">
+          <label class="check__label">
+            <input type="checkbox" required />
+            <span>Ho letto e accetto la <a href="#">Privacy Policy</a></span>
+          </label>
+        </div>
+        <button type="submit" class="btn btn--primary form__submit">Invia richiesta</button>
+        <p class="form__note">Risposta garantita entro 24 ore · Nessun impegno</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Mamitas</span>
+        <span class="footer__sub">Spazio Eventi · Via Nassa 14 · Lugano</span>
+      </div>
+      <nav class="footer__nav">
+        <a href="#spazio">Lo Spazio</a>
+        <a href="#eventi">Tipi di Evento</a>
+        <a href="#pacchetti">Pacchetti</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#richiedi">Preventivo</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2025 Mamitas Bar · P.IVA CH-123.456.789</span>
+        <span><a href="#">Privacy Policy</a> · <a href="#">Cookie</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
